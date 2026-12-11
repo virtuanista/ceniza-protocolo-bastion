@@ -1,10 +1,7 @@
 <p align="center"><a href="README.md">Español</a> · <b>English</b></p>
 
 <a href="https://virtuanista.github.io/ceniza-protocolo-bastion/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="Screenshot of CENIZA: Protocolo Bastión running in the browser">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="Screenshot of CENIZA: Protocolo Bastión running in the browser">
 </a>
 
 <div align="center">
@@ -160,6 +157,6 @@ Libraries: [three.js](https://threejs.org) (MIT), [ws](https://github.com/websoc
 
 <div align="center">
 
-Made by [Pepe Alvar](https://github.com/virtuanista)
+Made by [Pepe Alvar](https://github.com/virtuanista) · [Portfolio](https://virtuanista.github.io/en/) · [Project page](https://virtuanista.github.io/en/p/ceniza/)
 
 </div>
